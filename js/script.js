@@ -46,3 +46,12 @@ resetBtn.addEventListener("click", function () {
  messageBox.textContent = "";
  messageBox.className = "";
 });
+
+
+//Live Character Counter
+const messageInput = document.getElementById("message")
+const charcount = document.getElementById("charcount")
+
+messageInput.addEventListener("input", function() {
+   charcount.textContent = messageInput.value.length + "characters";
+}});
