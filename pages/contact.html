@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
      <title>Contact - Student Profile</title>
-     <link rel="stylesheet" href="styles.css">
+     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
  
@@ -11,9 +11,9 @@
  <header>
  <h1>My Profile</h1>
  <nav>
- <a href="index.html">Home</a>
- <a href="education.html">Education</a>
- <a href="contact.html" class="active">Contact</a>
+ <a href="../index.html">Home</a>
+ <a href="../pages/education.old.html">Education</a>
+ <a href="../pages/contact.html" class="active">Contact</a>
  </nav>
  </header>
 
@@ -21,7 +21,7 @@
  <section>
  <h2>Contact Me</h2>
  <p>Please fill in the form below to send a message or inquiry.</p>
- <form action="#" method="post">
+ <form id="contactForm" action='#'method="post"> <novalidate>
  <label for="fullname">Full Name:</label>
  <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" 
 required>
@@ -43,6 +43,7 @@ here..." required></textarea>
  <button type="reset" class="btn-reset">Clear Form</button>
  </form>
  </section>
+ <div id="formMessage" role="status"></div>
  <section>
     <h2>Contact Form Section</h2>
     <ul>
@@ -58,5 +59,8 @@ here..." required></textarea>
  <p>&copy; 2026 Student Name. All Rights Reserved.</p>
  </footer>
 
+ <!--Link to External Javascript -->
+ <script src="../js/script.js"></script>
+ 
 </body>
 </html>
