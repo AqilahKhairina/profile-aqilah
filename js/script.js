@@ -2,6 +2,8 @@
 const contactForm = document.getElementById("contactForm");
 const messageBox = document.getElementById("formMessage");
 const resetBtn = document.querySelector(".btn-reset");
+
+
 // 2. Listen for when the user clicks "Send Message"
 contactForm.addEventListener("submit", function (event) {
  // Prevent the browser from reloading the page
@@ -12,6 +14,7 @@ contactForm.addEventListener("submit", function (event) {
  const purposeSelect = document.getElementById("purpose");
  const purposeText = purposeSelect.options[purposeSelect.selectedIndex].text;
  const message = document.getElementById("message").value.trim();
+
  // Clear previous message styling
  messageBox.className = "";
  // Check 1: Required fields must not be empty
@@ -20,6 +23,7 @@ contactForm.addEventListener("submit", function (event) {
  messageBox.className = "msg-error";
  return;
  }
+ 
  // Check 2: Basic email format validation
  if (!email.includes("@") || !email.includes(".")) {
  messageBox.textContent = "Please enter a valid email address (e.g., 
